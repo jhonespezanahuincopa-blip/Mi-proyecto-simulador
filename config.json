@@ -1,7 +1,7 @@
 {
-  "largo": 5.0,
-  "ancho": 4.0,
-  "altura": 2.8,
-  "num_lamparas": 3,
-  "potencia_lampara_w": 18
+  "largo": 12.5,
+  "ancho": 9.0,
+  "num_aspersores": 6,
+  "caudal_l_min": 8.5,
+  "horas_riego": 2.0
 }
